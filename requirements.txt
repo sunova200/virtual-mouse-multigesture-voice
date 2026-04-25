@@ -1,0 +1,28 @@
+# VirtualMouse — Dependencies
+# Install: pip install -r requirements.txt
+# Works on Python 3.10+ on Windows
+
+# Core — Computer Vision & Hand Tracking
+opencv-python
+mediapipe
+numpy
+protobuf
+
+# Mouse & Keyboard Control
+pyautogui
+
+# System Controls (Windows)
+pycaw
+comtypes
+screen-brightness-control
+
+# GUI Dashboard
+customtkinter
+
+# Voice — Text-to-Speech (announcer)
+pyttsx3
+
+# Voice — Speech Recognition
+sounddevice
+vosk
+faster-whisper
